@@ -1,7 +1,162 @@
+*{ 
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+} 
 body{ 
-    background-color: #f5efff;
-    margin: 0; 
-    padding:
-    color: #3d2852; 
-    
+    font-family: Arial, sans-serif;
+    background-color:#fffaf2; 
+    color: #45265e;
+} 
+header{ 
+    background-color: #713c87; 
+    color: white; 
+    padding: 20px 9%;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+} 
+header h1{ 
+    font-size: 23px;
+ } 
+ nav a{ 
+    color: white; 
+    text-decoration: none; 
+    margin-left: 20px; 
+    font-size: 14px; 
+ } 
+ nav a{ 
+    color:#e6d2f5;
+ } 
+ .inicio{ 
+    text-align: center; 
+    padding: 35px 20px; 
+    background-color: #fffaf2; 
+ } 
+ .inici h2{ 
+    font-size: 32px; 
+    color: #713c87; 
+    margin-bottom: 18px; 
+ } 
+ .inicio p{ 
+    font-size: 15px; 
+    margin-bottom: 28px; 
+ } 
+ .botao{ 
+    display: inline-block; 
+    background-color: #79439a; 
+    color: white;
+    text-decoration: none; 
+    padding: 13px 25px; 
+    border-radius: 20px; 
+    font-weight: bold;
+ } 
+ .botao:hover{ 
+background-color: #582d70;
+ } 
+ .cardapio h2{ 
+color: #713c87; 
+font-size: 29px; 
+margin-bottom: 15px;
+ } 
+ .produtos{ 
+    display: flex; 
+    gap: 18px; 
+ } 
+ .produto{ 
+    background-color: #efddf7; 
+    padding: 22px; 
+    border-radius: 17px; 
+    flex: 1; 
+    border: 1px solid #e8d9ec;
+ } 
+ .produto h3{ 
+    color: #582d70; 
+    margin-bottom: 15px; 
+    line-height: 1.4; 
+ } 
+ .produto p{ 
+    font-size: 14px; 
+    margin-bottom: 15px; 
+     line-height: 1.4; 
+ }
+ .produto.preco{ 
+color: #582d70; 
+font-weight: bold;
+font-size: 19px;
+ } 
+ .encomenda{ 
+    padding: 0 9% 30px; 
+ } 
+ .encomenda h2{ 
+    color: #713c87;
+    font-size: 29px; 
+    margin-bottom: 10px;
+ } 
+ .formulario{ 
+    background-color: #efddf7;
+    padding: 25px; 
+    border-radius: 17px; 
+    max-width: 620px; 
+    border: 1px solid #dfc4ed;
+    box-shadow: 0 2px 4px #e8d9ec;
+ } 
+ label{ 
+    display: block; 
+    font-weight: bold; 
+    margin-bottom: 6px; 
+    color: #582d70;
+ } 
+ input{ 
+    width: 100%; 
+    padding: 10px; 
+    margin-bottom: 15px; 
+    border: 1px solid #c5a3dc; 
+    border-radius: 10px; 
+    background-color: #fffdfb; 
+    font-size: 14px;
+ } 
+button{ 
+    background-color: #713c87; 
+    color: white; 
+    padding: 12px 30px; 
+    border: none;
+    border-radius: 20px; 
+    cursor: pointer; 
+    font-size: 15px; 
+    font-weight: bold;
+ } 
+ button:hover{ 
+    background-color: #582d70;
+ } 
+ footer{ 
+    background-color: #713c87;
+    color: white;
+    padding: 20px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+} 
+footer h3{ 
+    font-size: 13px;
+} 
+@media(max-width:700px){ 
+    herder{ 
+        flex-direction: column;
+        gap: 18px;
+    }
+} 
+nav a{ 
+    margin: 0 7px;
+} 
+.produtos{ 
+    flex-direction: column;
+} 
+footer{ 
+    flex-direction: column; 
+    gap: 12px;
+    text-align: center;
+} 
+.inicio h2{ 
+    font-size: 25px;
 }
